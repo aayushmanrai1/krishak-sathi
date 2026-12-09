@@ -1,0 +1,48 @@
+"""Texts: listing cards, order review, harvest review (English + Nepali draft)."""
+
+EN = {
+    "details": "Details",
+    "lbl_farmer": "Farmer", "lbl_vegetable": "Vegetable", "lbl_quantity": "Quantity", "lbl_price": "Asking price",
+    "lbl_total": "Estimated total", "lbl_ready": "Ready from", "lbl_location": "Location", "lbl_needed": "Needed by",
+    "lbl_available": "Available quantity", "lbl_district": "District",
+    "order_review": "Review order", "order_edit": "Edit",
+    "order_confirm_title": "Order confirmation",
+    "order_confirm_note": "The farmer must accept the request before it is confirmed.",
+    "sold_out": "Nothing left to order right now.",
+    "listing_review_btn": "Review harvest listing", "listing_publish": "Publish harvest", "listing_draft_btn": "Save as draft",
+    "listing_edit_btn": "Edit details", "listing_add": "Add new harvest",
+    "listing_review_title": "Review & publish", "listing_review_sub": "Check the details before publishing.",
+    # Photos come WITH the harvest (Proposed, 4 Dec 2026)
+    "new_photos_title": "Photos of the harvest",
+    "new_photos_help": "Add 1 to 5 clear photos. Buyers see them. You need at least one photo to publish; a draft can be saved without.",
+    "new_photos_needed": "Add at least one photo to publish this harvest. You can still save it as a draft.",
+    "loc_approx_shared": "Approximate position shared", "loc_exact_shared": "Exact position shared", "loc_none": "No position added",
+    "tab_all_harvests": "All harvests", "tab_near_me": "Near me",
+    "payments_title": "Payment history", "payments_sub": "Keep payment records in one place.",
+    "payments_note_title": "Payment note",
+    "payments_note": "Record direct cash or bank payments. The app does not process payments.",
+    "payments_none": "No orders with payments yet.",
+}
+
+NE = {
+    "details": "विवरण",
+    "lbl_farmer": "किसान", "lbl_vegetable": "तरकारी", "lbl_quantity": "परिमाण", "lbl_price": "माग गरिएको मूल्य",
+    "lbl_total": "अनुमानित जम्मा", "lbl_ready": "तयार हुने मिति", "lbl_location": "स्थान", "lbl_needed": "कहिलेसम्म चाहिने",
+    "lbl_available": "उपलब्ध परिमाण", "lbl_district": "जिल्ला",
+    "order_review": "अर्डर जाँच्नुहोस्", "order_edit": "सच्याउनुहोस्",
+    "order_confirm_title": "अर्डर पुष्टि",
+    "order_confirm_note": "अनुरोध पुष्टि हुनुअघि किसानले स्वीकार गर्नुपर्छ।",
+    "sold_out": "अहिले अर्डर गर्न केही बाँकी छैन।",
+    "listing_review_btn": "उब्जनी सूची जाँच्नुहोस्", "listing_publish": "उब्जनी प्रकाशित गर्नुहोस्", "listing_draft_btn": "मस्यौदा सुरक्षित गर्नुहोस्",
+    "listing_edit_btn": "विवरण सच्याउनुहोस्", "listing_add": "नयाँ उब्जनी थप्नुहोस्",
+    "listing_review_title": "जाँच र प्रकाशन", "listing_review_sub": "प्रकाशित गर्नुअघि विवरण जाँच्नुहोस्।",
+    "new_photos_title": "उब्जनीका फोटो",
+    "new_photos_help": "१ देखि ५ वटा प्रस्ट फोटो थप्नुहोस्। खरिदकर्ताले यी देख्छन्। प्रकाशित गर्न कम्तीमा एउटा फोटो चाहिन्छ; फोटो बिना मस्यौदा सुरक्षित गर्न सकिन्छ।",
+    "new_photos_needed": "यो उब्जनी प्रकाशित गर्न कम्तीमा एउटा फोटो थप्नुहोस्। मस्यौदा भने फोटो बिना पनि सुरक्षित गर्न सकिन्छ।",
+    "loc_approx_shared": "अनुमानित स्थान देखाइन्छ", "loc_exact_shared": "ठ्याक्कै स्थान देखाइन्छ", "loc_none": "स्थान थपिएको छैन",
+    "tab_all_harvests": "सबै उब्जनी", "tab_near_me": "मेरो नजिक",
+    "payments_title": "भुक्तानी इतिहास", "payments_sub": "भुक्तानीका रेकर्ड एकै ठाउँमा राख्नुहोस्।",
+    "payments_note_title": "भुक्तानी सूचना",
+    "payments_note": "प्रत्यक्ष नगद वा बैंक भुक्तानी रेकर्ड गर्नुहोस्। एपले भुक्तानी प्रशोधन गर्दैन।",
+    "payments_none": "अहिलेसम्म भुक्तानी भएका अर्डर छैनन्।",
+}

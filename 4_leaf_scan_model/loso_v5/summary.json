@@ -1,0 +1,162 @@
+{
+ "final_temperature": 1.65,
+ "new_place_accuracy": 0.439,
+ "best_temperature_per_set": {
+  "bangladesh_hossain_field": 1.65,
+  "bangladesh_pirojpur_field": 1.8,
+  "bangladesh_rachin_field": 1.55,
+  "ghana_ccmt_field": 2.35,
+  "netrokona_field": 1.25,
+  "pakistan_field": 1.2,
+  "plantdoc_web": 1.7
+ },
+ "runs": {
+  "bangladesh_hossain_field": {
+   "new": {
+    "n": 2044,
+    "accuracy": 0.355,
+    "likely_share": 0.046,
+    "accuracy_when_likely": 0.457,
+    "cannot_tell_share": 0.631,
+    "wrong_book_link_when_likely": 0.016
+   },
+   "temperature_used": 1.62,
+   "old": {
+    "n": 1555,
+    "accuracy": 0.064,
+    "likely_share": 0.132,
+    "accuracy_when_likely": 0.039
+   },
+   "bangladesh_healthy_or_not": {
+    "new": 0.842,
+    "old": 0.613
+   }
+  },
+  "bangladesh_pirojpur_field": {
+   "new": {
+    "n": 666,
+    "accuracy": 0.425,
+    "likely_share": 0.152,
+    "accuracy_when_likely": 0.683,
+    "cannot_tell_share": 0.491,
+    "wrong_book_link_when_likely": 0.003
+   },
+   "temperature_used": 1.6,
+   "old": {
+    "n": 666,
+    "accuracy": 0.068,
+    "likely_share": 0.065,
+    "accuracy_when_likely": 0.047
+   },
+   "bangladesh_healthy_or_not": {
+    "new": 0.942,
+    "old": 0.613
+   }
+  },
+  "bangladesh_rachin_field": {
+   "new": {
+    "n": 2083,
+    "accuracy": 0.434,
+    "likely_share": 0.115,
+    "accuracy_when_likely": 0.644,
+    "cannot_tell_share": 0.561,
+    "wrong_book_link_when_likely": 0.035
+   },
+   "temperature_used": 1.67,
+   "old": {
+    "n": 1276,
+    "accuracy": 0.094,
+    "likely_share": 0.076,
+    "accuracy_when_likely": 0.113
+   },
+   "bangladesh_healthy_or_not": {
+    "new": 0.786,
+    "old": 0.613
+   }
+  },
+  "ghana_ccmt_field": {
+   "new": {
+    "n": 3237,
+    "accuracy": 0.266,
+    "likely_share": 0.132,
+    "accuracy_when_likely": 0.685,
+    "cannot_tell_share": 0.552,
+    "wrong_book_link_when_likely": 0.028
+   },
+   "temperature_used": 1.6,
+   "old": {
+    "n": 3237,
+    "accuracy": 0.312,
+    "likely_share": 0.148,
+    "accuracy_when_likely": 0.373
+   },
+   "bangladesh_healthy_or_not": {
+    "new": 0.82,
+    "old": 0.613
+   }
+  },
+  "netrokona_field": {
+   "new": {
+    "n": 1938,
+    "accuracy": 0.603,
+    "likely_share": 0.365,
+    "accuracy_when_likely": 0.89,
+    "cannot_tell_share": 0.349,
+    "wrong_book_link_when_likely": 0.01
+   },
+   "temperature_used": 1.67,
+   "old": {
+    "n": 1938,
+    "accuracy": 0.203,
+    "likely_share": 0.166,
+    "accuracy_when_likely": 0.329
+   },
+   "bangladesh_healthy_or_not": {
+    "new": 0.874,
+    "old": 0.613
+   }
+  },
+  "pakistan_field": {
+   "new": {
+    "n": 511,
+    "accuracy": 0.53,
+    "likely_share": 0.119,
+    "accuracy_when_likely": 0.885,
+    "cannot_tell_share": 0.593,
+    "wrong_book_link_when_likely": 0.002
+   },
+   "temperature_used": 1.67,
+   "old": {
+    "n": 511,
+    "accuracy": 0.223,
+    "likely_share": 0.141,
+    "accuracy_when_likely": 0.361
+   },
+   "bangladesh_healthy_or_not": {
+    "new": 0.78,
+    "old": 0.613
+   }
+  },
+  "plantdoc_web": {
+   "new": {
+    "n": 679,
+    "accuracy": 0.462,
+    "likely_share": 0.169,
+    "accuracy_when_likely": 0.722,
+    "cannot_tell_share": 0.49,
+    "wrong_book_link_when_likely": 0.01
+   },
+   "temperature_used": 1.6,
+   "old": {
+    "n": 679,
+    "accuracy": 0.243,
+    "likely_share": 0.253,
+    "accuracy_when_likely": 0.366
+   },
+   "bangladesh_healthy_or_not": {
+    "new": 0.762,
+    "old": 0.613
+   }
+  }
+ }
+}

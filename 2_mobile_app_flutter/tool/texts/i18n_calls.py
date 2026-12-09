@@ -1,0 +1,73 @@
+"""Texts: calls inside the app between the farmer and the buyer (3-4 Dec 2026).
+
+Proposed (the student's request on 3-4 Dec 2026; needs supervisor approval). The phone's own Call button stays; this
+adds "Call in the app" (internet instead of phone credit, nothing recorded). Keys call_* are used by
+lib/features/calls/in_app_call.dart and call_media.dart.
+Nepali is a FIRST DRAFT: a Nepali speaker (ideally a farmer and a shop owner) must check it.
+"""
+
+EN = {
+    "call_app_btn": "Call in the app",
+    "call_back_btn": "Call back in the app",
+    "call_title": "Krishak Sathi call · nothing is recorded",
+    "call_about": "Order {code} · {crop}",
+    "call_starting": "Opening the microphone…",
+    "call_calling": "Calling… (their app must be open)",
+    "call_incoming": "is calling you",
+    "call_connecting": "Connecting…",
+    "call_answer": "Answer",
+    "call_decline": "Decline",
+    "call_end": "End",
+    "call_mute": "Mute",
+    "call_unmute": "Unmute",
+    "call_speaker": "Loudspeaker",
+    "call_close": "Close",
+    "call_note": "The call uses the internet, not phone credit, and goes straight between the two phones. If it does not connect, use the phone Call button.",
+    "call_ended": "Call ended",
+    "call_declined": "The other person did not take the call.",
+    "call_no_answer": "No answer. Their app may be closed: try the phone Call button or send a message.",
+    "call_missed_in": "Missed call",
+    "call_lost": "The connection was lost.",
+    "call_failed": "The call could not connect. This often happens on different networks. Please use the phone Call button.",
+    "call_not_connected": "The call could not be started.",
+    "call_need_https": "In a browser, calls need the https link (or this computer). Please use the phone Call button.",
+    "call_mic_denied": "Please allow the microphone for Krishak Sathi, then try again.",
+    "call_no_mic": "No microphone was found on this device.",
+    "call_minimize": "Minimize (or swipe down): use the app during the call",
+    "call_bar_open": "Tap to open the call",
+    "call_tap_sound": "Tap here to hear the other person",
+    "upd_call_missed": "Missed call in the app from {who} about order {code} ({crop}).",
+}
+
+NE = {
+    "call_app_btn": "एपबाटै फोन गर्नुहोस्",
+    "call_back_btn": "एपबाटै फेरि फोन गर्नुहोस्",
+    "call_title": "कृषक साथी कल · केही रेकर्ड हुँदैन",
+    "call_about": "अर्डर {code} · {crop}",
+    "call_starting": "माइक्रोफोन खुल्दैछ…",
+    "call_calling": "फोन गरिँदैछ… (उहाँको एप खुला हुनुपर्छ)",
+    "call_incoming": "ले तपाईंलाई फोन गर्दै हुनुहुन्छ",
+    "call_connecting": "जोडिँदैछ…",
+    "call_answer": "उठाउनुहोस्",
+    "call_decline": "नउठाउने",
+    "call_end": "राख्नुहोस्",
+    "call_mute": "आवाज बन्द",
+    "call_unmute": "आवाज खोल्नुहोस्",
+    "call_speaker": "लाउडस्पिकर",
+    "call_close": "बन्द गर्नुहोस्",
+    "call_note": "यो कलले फोनको ब्यालेन्स होइन, इन्टरनेट प्रयोग गर्छ र सिधै दुई फोनबीच जान्छ। जोडिएन भने फोनको कल बटन प्रयोग गर्नुहोस्।",
+    "call_ended": "कल सकियो",
+    "call_declined": "अर्को व्यक्तिले कल उठाउनुभएन।",
+    "call_no_answer": "कसैले उठाएन। उहाँको एप बन्द हुन सक्छ: फोनको कल बटन वा सन्देश प्रयोग गर्नुहोस्।",
+    "call_missed_in": "छुटेको कल",
+    "call_lost": "सम्पर्क टुट्यो।",
+    "call_failed": "कल जोडिन सकेन। फरक नेटवर्कमा यस्तो प्रायः हुन्छ। कृपया फोनको कल बटन प्रयोग गर्नुहोस्।",
+    "call_not_connected": "कल सुरु गर्न सकिएन।",
+    "call_need_https": "ब्राउजरमा कलका लागि https लिङ्क (वा यही कम्प्युटर) चाहिन्छ। कृपया फोनको कल बटन प्रयोग गर्नुहोस्।",
+    "call_mic_denied": "कृपया कृषक साथीलाई माइक्रोफोन प्रयोग गर्न अनुमति दिनुहोस्, अनि फेरि प्रयास गर्नुहोस्।",
+    "call_no_mic": "यो उपकरणमा माइक्रोफोन भेटिएन।",
+    "call_minimize": "सानो बनाउनुहोस् (वा तल सार्नुहोस्): कलकै बेला एप चलाउनुहोस्",
+    "call_bar_open": "कल खोल्न थिच्नुहोस्",
+    "call_tap_sound": "अर्को व्यक्तिको आवाज सुन्न यहाँ थिच्नुहोस्",
+    "upd_call_missed": "{who} ले अर्डर {code} ({crop}) बारे एपबाट गरेको कल छुट्यो।",
+}

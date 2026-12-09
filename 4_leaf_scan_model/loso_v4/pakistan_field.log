@@ -1,0 +1,85 @@
+held out: pakistan_field (511 photos); near copies dropped from training: 0
+classes: 11 dropped: none
+train 14315  val 1738  test 3309
+device: mps
+round 1/8  train acc 0.467  loss 1.846  val field 0.685  val lab 0.613  (32 s)
+round 2/8  train acc 0.746  loss 1.161  val field 0.792  val lab 0.878  (57 s)
+round 3/8  train acc 0.838  loss 0.950  val field 0.814  val lab 0.927  (58 s)
+round 4/8  train acc 0.868  loss 0.876  val field 0.836  val lab 0.934  (58 s)
+round 5/8  train acc 0.889  loss 0.823  val field 0.853  val lab 0.958  (57 s)
+round 6/8  train acc 0.894  loss 0.793  val field 0.859  val lab 0.962  (56 s)
+round 7/8  train acc 0.902  loss 0.777  val field 0.862  val lab 0.968  (58 s)
+round 8/8  train acc 0.910  loss 0.764  val field 0.865  val lab 0.969  (60 s)
+temperature: 0.7 (fitted on field validation photos)
+{
+ "bangladesh_field_heldout": {
+  "n": 941,
+  "accuracy": null,
+  "likely_share": null,
+  "accuracy_when_likely": null,
+  "healthy_or_not_accuracy": 0.878
+ },
+ "bangladesh_hossain_field": {
+  "n": 212,
+  "accuracy": 0.986,
+  "likely_share": 0.976,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "bangladesh_rachin_field": {
+  "n": 220,
+  "accuracy": 0.627,
+  "likely_share": 0.727,
+  "accuracy_when_likely": 0.75,
+  "healthy_or_not_accuracy": null
+ },
+ "netrokona_field": {
+  "n": 181,
+  "accuracy": 1.0,
+  "likely_share": 1.0,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "pakistan_field": {
+  "n": 511,
+  "accuracy": 0.491,
+  "likely_share": 0.521,
+  "accuracy_when_likely": 0.665,
+  "healthy_or_not_accuracy": null
+ },
+ "plantdoc_web": {
+  "n": 67,
+  "accuracy": 0.567,
+  "likely_share": 0.716,
+  "accuracy_when_likely": 0.667,
+  "healthy_or_not_accuracy": null
+ },
+ "plantvillage_lab": {
+  "n": 1071,
+  "accuracy": 0.981,
+  "likely_share": 0.984,
+  "accuracy_when_likely": 0.989,
+  "healthy_or_not_accuracy": null
+ },
+ "tuta_nigeria_field": {
+  "n": 103,
+  "accuracy": 0.738,
+  "likely_share": 0.854,
+  "accuracy_when_likely": 0.807,
+  "healthy_or_not_accuracy": null
+ },
+ "wikimedia_web": {
+  "n": 3,
+  "accuracy": 0.333,
+  "likely_share": 0.667,
+  "accuracy_when_likely": 0.5,
+  "healthy_or_not_accuracy": null
+ },
+ "ALL_FIELD_PHOTOS": {
+  "n": 1297,
+  "accuracy": 0.689,
+  "likely_share": 0.734,
+  "accuracy_when_likely": 0.829,
+  "healthy_or_not_accuracy": null
+ }
+}

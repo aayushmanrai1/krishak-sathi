@@ -1,0 +1,71 @@
+held out: pakistan_field (550 photos); near copies dropped from training: 18
+classes: 10 dropped: ['tomato__leaf_miner']
+train 10918  val 1317  test 2863
+device: mps
+round 1/8  train acc 0.537  loss 1.685  val field 0.812  val lab 0.635  (32 s)
+round 2/8  train acc 0.779  loss 1.037  val field 0.885  val lab 0.925  (57 s)
+round 3/8  train acc 0.883  loss 0.817  val field 0.897  val lab 0.931  (57 s)
+round 4/8  train acc 0.913  loss 0.752  val field 0.912  val lab 0.943  (58 s)
+round 5/8  train acc 0.935  loss 0.700  val field 0.904  val lab 0.963  (61 s)
+round 6/8  train acc 0.947  loss 0.669  val field 0.916  val lab 0.970  (58 s)
+round 7/8  train acc 0.955  loss 0.649  val field 0.912  val lab 0.969  (57 s)
+round 8/8  train acc 0.964  loss 0.639  val field 0.920  val lab 0.967  (56 s)
+temperature: 0.75 (fitted on field validation photos)
+{
+ "bangladesh_field_heldout": {
+  "n": 941,
+  "accuracy": null,
+  "likely_share": null,
+  "accuracy_when_likely": null,
+  "healthy_or_not_accuracy": 0.915
+ },
+ "netrokona_field": {
+  "n": 181,
+  "accuracy": 1.0,
+  "likely_share": 1.0,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "pakistan_field": {
+  "n": 550,
+  "accuracy": 0.451,
+  "likely_share": 0.647,
+  "accuracy_when_likely": 0.553,
+  "healthy_or_not_accuracy": null
+ },
+ "plantdoc_web": {
+  "n": 67,
+  "accuracy": 0.552,
+  "likely_share": 0.731,
+  "accuracy_when_likely": 0.673,
+  "healthy_or_not_accuracy": null
+ },
+ "plantvillage_lab": {
+  "n": 1071,
+  "accuracy": 0.981,
+  "likely_share": 0.988,
+  "accuracy_when_likely": 0.989,
+  "healthy_or_not_accuracy": null
+ },
+ "tuta_nigeria_field": {
+  "n": 50,
+  "accuracy": 1.0,
+  "likely_share": 1.0,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "wikimedia_web": {
+  "n": 3,
+  "accuracy": 0.333,
+  "likely_share": 0.667,
+  "accuracy_when_likely": 0.5,
+  "healthy_or_not_accuracy": null
+ },
+ "ALL_FIELD_PHOTOS": {
+  "n": 851,
+  "accuracy": 0.608,
+  "likely_share": 0.75,
+  "accuracy_when_likely": 0.724,
+  "healthy_or_not_accuracy": null
+ }
+}

@@ -1,0 +1,100 @@
+input 320 px, lab share 0.3, balance sources: True
+held out: plantdoc_web (679 photos); near copies dropped from training: 0
+classes: 11 dropped: none
+train 17296  val 2115  test 3854
+device: mps
+round 1/8  train acc 0.475  loss 1.806  val field 0.476  val lab 0.612  (44 s)
+round 2/8  train acc 0.720  loss 1.217  val field 0.669  val lab 0.880  (121 s)
+round 3/8  train acc 0.812  loss 1.000  val field 0.768  val lab 0.912  (120 s)
+round 4/8  train acc 0.851  loss 0.907  val field 0.839  val lab 0.951  (120 s)
+round 5/8  train acc 0.869  loss 0.851  val field 0.818  val lab 0.964  (119 s)
+round 6/8  train acc 0.893  loss 0.802  val field 0.857  val lab 0.967  (123 s)
+round 7/8  train acc 0.906  loss 0.771  val field 0.867  val lab 0.976  (127 s)
+round 8/8  train acc 0.906  loss 0.767  val field 0.863  val lab 0.973  (143 s)
+temperature: 0.75 (fitted on field validation photos)
+{
+ "bangladesh_field_heldout": {
+  "n": 941,
+  "accuracy": null,
+  "likely_share": null,
+  "accuracy_when_likely": null,
+  "healthy_or_not_accuracy": 0.762
+ },
+ "bangladesh_hossain_field": {
+  "n": 212,
+  "accuracy": 0.995,
+  "likely_share": 1.0,
+  "accuracy_when_likely": 0.995,
+  "healthy_or_not_accuracy": null
+ },
+ "bangladesh_pirojpur_field": {
+  "n": 62,
+  "accuracy": 0.855,
+  "likely_share": 0.806,
+  "accuracy_when_likely": 0.94,
+  "healthy_or_not_accuracy": null
+ },
+ "bangladesh_rachin_field": {
+  "n": 220,
+  "accuracy": 0.609,
+  "likely_share": 0.709,
+  "accuracy_when_likely": 0.718,
+  "healthy_or_not_accuracy": null
+ },
+ "ghana_ccmt_field": {
+  "n": 308,
+  "accuracy": 0.838,
+  "likely_share": 0.841,
+  "accuracy_when_likely": 0.888,
+  "healthy_or_not_accuracy": null
+ },
+ "netrokona_field": {
+  "n": 181,
+  "accuracy": 1.0,
+  "likely_share": 0.994,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "pakistan_field": {
+  "n": 74,
+  "accuracy": 0.77,
+  "likely_share": 0.824,
+  "accuracy_when_likely": 0.836,
+  "healthy_or_not_accuracy": null
+ },
+ "plantdoc_web": {
+  "n": 679,
+  "accuracy": 0.462,
+  "likely_share": 0.66,
+  "accuracy_when_likely": 0.545,
+  "healthy_or_not_accuracy": null
+ },
+ "plantvillage_lab": {
+  "n": 1071,
+  "accuracy": 0.982,
+  "likely_share": 0.986,
+  "accuracy_when_likely": 0.991,
+  "healthy_or_not_accuracy": null
+ },
+ "tuta_nigeria_field": {
+  "n": 103,
+  "accuracy": 0.806,
+  "likely_share": 0.864,
+  "accuracy_when_likely": 0.843,
+  "healthy_or_not_accuracy": null
+ },
+ "wikimedia_web": {
+  "n": 3,
+  "accuracy": 0.333,
+  "likely_share": 0.667,
+  "accuracy_when_likely": 0.5,
+  "healthy_or_not_accuracy": null
+ },
+ "ALL_FIELD_PHOTOS": {
+  "n": 1842,
+  "accuracy": 0.701,
+  "likely_share": 0.791,
+  "accuracy_when_likely": 0.79,
+  "healthy_or_not_accuracy": null
+ }
+}

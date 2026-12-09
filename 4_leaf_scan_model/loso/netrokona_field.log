@@ -1,0 +1,71 @@
+held out: netrokona_field (1945 photos); near copies dropped from training: 5
+classes: 10 dropped: ['tomato__leaf_miner']
+train 9769  val 1189  test 4153
+device: mps
+round 1/8  train acc 0.458  loss 1.800  val field 0.489  val lab 0.620  (30 s)
+round 2/8  train acc 0.736  loss 1.133  val field 0.684  val lab 0.899  (57 s)
+round 3/8  train acc 0.848  loss 0.891  val field 0.722  val lab 0.935  (56 s)
+round 4/8  train acc 0.880  loss 0.823  val field 0.737  val lab 0.951  (56 s)
+round 5/8  train acc 0.907  loss 0.750  val field 0.737  val lab 0.957  (57 s)
+round 6/8  train acc 0.925  loss 0.714  val field 0.774  val lab 0.962  (57 s)
+round 7/8  train acc 0.935  loss 0.696  val field 0.744  val lab 0.965  (56 s)
+round 8/8  train acc 0.937  loss 0.688  val field 0.744  val lab 0.963  (57 s)
+temperature: 0.95 (fitted on field validation photos)
+{
+ "bangladesh_field_heldout": {
+  "n": 941,
+  "accuracy": null,
+  "likely_share": null,
+  "accuracy_when_likely": null,
+  "healthy_or_not_accuracy": 0.928
+ },
+ "netrokona_field": {
+  "n": 1945,
+  "accuracy": 0.391,
+  "likely_share": 0.482,
+  "accuracy_when_likely": 0.51,
+  "healthy_or_not_accuracy": null
+ },
+ "pakistan_field": {
+  "n": 76,
+  "accuracy": 0.829,
+  "likely_share": 0.816,
+  "accuracy_when_likely": 0.903,
+  "healthy_or_not_accuracy": null
+ },
+ "plantdoc_web": {
+  "n": 67,
+  "accuracy": 0.642,
+  "likely_share": 0.597,
+  "accuracy_when_likely": 0.85,
+  "healthy_or_not_accuracy": null
+ },
+ "plantvillage_lab": {
+  "n": 1071,
+  "accuracy": 0.983,
+  "likely_share": 0.97,
+  "accuracy_when_likely": 0.992,
+  "healthy_or_not_accuracy": null
+ },
+ "tuta_nigeria_field": {
+  "n": 50,
+  "accuracy": 1.0,
+  "likely_share": 0.98,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "wikimedia_web": {
+  "n": 3,
+  "accuracy": 0.333,
+  "likely_share": 0.667,
+  "accuracy_when_likely": 0.5,
+  "healthy_or_not_accuracy": null
+ },
+ "ALL_FIELD_PHOTOS": {
+  "n": 2141,
+  "accuracy": 0.429,
+  "likely_share": 0.509,
+  "accuracy_when_likely": 0.567,
+  "healthy_or_not_accuracy": null
+ }
+}

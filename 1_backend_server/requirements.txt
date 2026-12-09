@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pymongo>=4.6
+pydantic>=2.6
+pydantic-settings>=2.2
+pytest>=8.0
+httpx>=0.27
+certifi>=2024.2   # trusted certificates for the road-distance (OSRM) call; checking stays on
+# crop scanning (optional; without these the Scan screen says "not ready")
+onnxruntime>=1.17
+numpy>=1.26
+pillow>=10.0

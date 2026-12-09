@@ -1,0 +1,71 @@
+held out: plantdoc_web (686 photos); near copies dropped from training: 16
+classes: 10 dropped: ['tomato__leaf_miner']
+train 10787  val 1305  test 3008
+device: mps
+round 1/8  train acc 0.590  loss 1.587  val field 0.839  val lab 0.649  (31 s)
+round 2/8  train acc 0.856  loss 0.891  val field 0.924  val lab 0.917  (56 s)
+round 3/8  train acc 0.918  loss 0.736  val field 0.928  val lab 0.940  (56 s)
+round 4/8  train acc 0.945  loss 0.678  val field 0.928  val lab 0.956  (56 s)
+round 5/8  train acc 0.950  loss 0.653  val field 0.932  val lab 0.971  (56 s)
+round 6/8  train acc 0.963  loss 0.627  val field 0.944  val lab 0.973  (56 s)
+round 7/8  train acc 0.965  loss 0.614  val field 0.928  val lab 0.973  (56 s)
+round 8/8  train acc 0.967  loss 0.612  val field 0.928  val lab 0.969  (56 s)
+temperature: 0.75 (fitted on field validation photos)
+{
+ "bangladesh_field_heldout": {
+  "n": 941,
+  "accuracy": null,
+  "likely_share": null,
+  "accuracy_when_likely": null,
+  "healthy_or_not_accuracy": 0.866
+ },
+ "netrokona_field": {
+  "n": 181,
+  "accuracy": 1.0,
+  "likely_share": 1.0,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "pakistan_field": {
+  "n": 76,
+  "accuracy": 0.724,
+  "likely_share": 0.908,
+  "accuracy_when_likely": 0.768,
+  "healthy_or_not_accuracy": null
+ },
+ "plantdoc_web": {
+  "n": 686,
+  "accuracy": 0.446,
+  "likely_share": 0.713,
+  "accuracy_when_likely": 0.532,
+  "healthy_or_not_accuracy": null
+ },
+ "plantvillage_lab": {
+  "n": 1071,
+  "accuracy": 0.989,
+  "likely_share": 0.989,
+  "accuracy_when_likely": 0.993,
+  "healthy_or_not_accuracy": null
+ },
+ "tuta_nigeria_field": {
+  "n": 50,
+  "accuracy": 1.0,
+  "likely_share": 1.0,
+  "accuracy_when_likely": 1.0,
+  "healthy_or_not_accuracy": null
+ },
+ "wikimedia_web": {
+  "n": 3,
+  "accuracy": 0.333,
+  "likely_share": 0.333,
+  "accuracy_when_likely": 0.0,
+  "healthy_or_not_accuracy": null
+ },
+ "ALL_FIELD_PHOTOS": {
+  "n": 996,
+  "accuracy": 0.595,
+  "likely_share": 0.793,
+  "accuracy_when_likely": 0.689,
+  "healthy_or_not_accuracy": null
+ }
+}

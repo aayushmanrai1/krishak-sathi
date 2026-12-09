@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "input_size": 224,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "classes": [
+  "tomato__bacterial_spot",
+  "tomato__early_blight",
+  "tomato__healthy",
+  "tomato__late_blight",
+  "tomato__leaf_miner",
+  "tomato__leaf_mold",
+  "tomato__septoria_leaf_spot",
+  "tomato__spider_mites_two_spotted_spider_mite",
+  "tomato__target_spot",
+  "tomato__tomato_mosaic_virus",
+  "tomato__tomato_yellow_leaf_curl_virus"
+ ],
+ "network": "average of timm:vit_small_patch14_dinov2.lvd142m and timm:vit_base_patch14_dinov2.lvd142m",
+ "model_sha256": "ab6edd95093b542807a166137414c959a7401a79bcc01ec9e7364d2fe22c4f59",
+ "test_accuracy": 0.51,
+ "test_accuracy_means": "leave-one-set-out: average accuracy on a whole photo set from a place left out of training",
+ "temperature": 1.0,
+ "trained_on": "tomato sets listed in 5_data_and_sources/tomato/scan_datasets/README.md (work folder tomato_work_v7, 30,843 photos)",
+ "left_out_doubtful_labels": [],
+ "trained": "2026-12-09",
+ "new_place_test": "leave-one-set-out on 8 places, 9 Dec 2026 (4_leaf_scan_model/loso_v7_dino2/report.md): 50.7 % on average, 36-63 % per place; 52.8 % on the 5 places the 3 Dec model was measured on (that model: 43.6 %)",
+ "sure_labels": [
+  "tomato__healthy",
+  "tomato__tomato_yellow_leaf_curl_virus"
+ ],
+ "sure_labels_note": "Only these labels may be called 'likely' (fairly sure). Chosen 9 Dec 2026 with 4_leaf_scan_model/sure_labels_check.py on the leave-one-set-out scores (loso_v7_dino2, 12303 field photos never trained on, temperature 1.23): labels whose answers at >= 60 % were right at least 75 % of the time (min 30 answers). Late blight was right only 55 % of the time when sure, so it is no longer on the list. Measured honestly (each place judged by a list chosen on the other places): 'likely' on 19 % of photos, right 89.8 % of those times.",
+ "network_note": "DINOv2 ViT-S/14 (Meta, Apache 2.0 licence, through timm), fine-tuned on this Mac on 9 Dec 2026",
+ "ensemble_note": "Averages the percentages of export_tomato_v7_dino2 (temperature 1.23) and export_tomato_v7_vitb (temperature 1.23); the file outputs log(average), so the server's softmax gives the average."
+}

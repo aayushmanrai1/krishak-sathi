@@ -1,0 +1,404 @@
+{
+ "version": 1,
+ "input_size": 224,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "classes": [
+  "tomato__bacterial_spot",
+  "tomato__early_blight",
+  "tomato__healthy",
+  "tomato__late_blight",
+  "tomato__leaf_miner",
+  "tomato__leaf_mold",
+  "tomato__septoria_leaf_spot",
+  "tomato__spider_mites_two_spotted_spider_mite",
+  "tomato__target_spot",
+  "tomato__tomato_mosaic_virus",
+  "tomato__tomato_yellow_leaf_curl_virus"
+ ],
+ "model_sha256": "f614d6cedac06cb2d69e76ff2270e29abc9f0eb639a8d3f735314e052124db96",
+ "test_accuracy": 0.43,
+ "test_accuracy_means": "leave-one-set-out: average accuracy on a whole photo set from a place left out of training",
+ "test_accuracy_lab": 0.989,
+ "per_class_accuracy": {
+  "tomato__bacterial_spot": 0.864,
+  "tomato__early_blight": 0.712,
+  "tomato__healthy": 0.954,
+  "tomato__late_blight": 0.908,
+  "tomato__leaf_miner": 0.802,
+  "tomato__leaf_mold": 0.765,
+  "tomato__septoria_leaf_spot": 0.769,
+  "tomato__spider_mites_two_spotted_spider_mite": 1.0,
+  "tomato__tomato_mosaic_virus": 0.364,
+  "tomato__tomato_yellow_leaf_curl_virus": 0.942
+ },
+ "temperature": 1.4,
+ "test_by_source": {
+  "bangladesh_field_heldout": {
+   "n": 941,
+   "healthy_or_not_accuracy": 0.964,
+   "old_model_healthy_or_not_accuracy": 0.613
+  },
+  "bangladesh_hossain_field": {
+   "n": 212,
+   "accuracy": 1.0,
+   "likely_share": 0.976,
+   "accuracy_when_likely": 1.0,
+   "per_class": {
+    "tomato__bacterial_spot": 1.0,
+    "tomato__early_blight": 1.0,
+    "tomato__healthy": 1.0,
+    "tomato__late_blight": 1.0,
+    "tomato__leaf_miner": 1.0,
+    "tomato__leaf_mold": 1.0,
+    "tomato__spider_mites_two_spotted_spider_mite": 1.0,
+    "tomato__tomato_yellow_leaf_curl_virus": 1.0
+   },
+   "old_model": {
+    "n": 164,
+    "accuracy": 0.037,
+    "likely_share": 0.165,
+    "accuracy_when_likely": 0.0,
+    "per_class": {
+     "tomato__bacterial_spot": 0.0,
+     "tomato__early_blight": 0.294,
+     "tomato__healthy": 0.0,
+     "tomato__late_blight": 0.043,
+     "tomato__leaf_mold": 0.0,
+     "tomato__spider_mites_two_spotted_spider_mite": 0.0,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.0
+    }
+   },
+   "new_model_same_photos": {
+    "n": 164,
+    "accuracy": 1.0,
+    "likely_share": 0.976,
+    "accuracy_when_likely": 1.0,
+    "per_class": {
+     "tomato__bacterial_spot": 1.0,
+     "tomato__early_blight": 1.0,
+     "tomato__healthy": 1.0,
+     "tomato__late_blight": 1.0,
+     "tomato__leaf_mold": 1.0,
+     "tomato__spider_mites_two_spotted_spider_mite": 1.0,
+     "tomato__tomato_yellow_leaf_curl_virus": 1.0
+    }
+   }
+  },
+  "bangladesh_rachin_field": {
+   "n": 220,
+   "accuracy": 0.709,
+   "likely_share": 0.309,
+   "accuracy_when_likely": 0.912,
+   "per_class": {
+    "tomato__bacterial_spot": 0.667,
+    "tomato__early_blight": 0.448,
+    "tomato__healthy": 0.912,
+    "tomato__late_blight": 0.583,
+    "tomato__leaf_miner": 0.837,
+    "tomato__tomato_yellow_leaf_curl_virus": 0.667
+   },
+   "old_model": {
+    "n": 134,
+    "accuracy": 0.112,
+    "likely_share": 0.097,
+    "accuracy_when_likely": 0.077,
+    "per_class": {
+     "tomato__bacterial_spot": 0.0,
+     "tomato__early_blight": 0.172,
+     "tomato__healthy": 0.0,
+     "tomato__late_blight": 0.25,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.111
+    }
+   },
+   "new_model_same_photos": {
+    "n": 134,
+    "accuracy": 0.627,
+    "likely_share": 0.239,
+    "accuracy_when_likely": 0.812,
+    "per_class": {
+     "tomato__bacterial_spot": 0.667,
+     "tomato__early_blight": 0.448,
+     "tomato__healthy": 0.912,
+     "tomato__late_blight": 0.583,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.667
+    }
+   }
+  },
+  "netrokona_field": {
+   "n": 181,
+   "accuracy": 1.0,
+   "likely_share": 0.967,
+   "accuracy_when_likely": 1.0,
+   "per_class": {
+    "tomato__early_blight": 1.0,
+    "tomato__healthy": 1.0,
+    "tomato__late_blight": 1.0,
+    "tomato__tomato_yellow_leaf_curl_virus": 1.0
+   },
+   "old_model": {
+    "n": 181,
+    "accuracy": 0.215,
+    "likely_share": 0.16,
+    "accuracy_when_likely": 0.414,
+    "per_class": {
+     "tomato__early_blight": 0.674,
+     "tomato__healthy": 0.0,
+     "tomato__late_blight": 0.2,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.0
+    }
+   },
+   "new_model_same_photos": {
+    "n": 181,
+    "accuracy": 1.0,
+    "likely_share": 0.967,
+    "accuracy_when_likely": 1.0,
+    "per_class": {
+     "tomato__early_blight": 1.0,
+     "tomato__healthy": 1.0,
+     "tomato__late_blight": 1.0,
+     "tomato__tomato_yellow_leaf_curl_virus": 1.0
+    }
+   }
+  },
+  "pakistan_field": {
+   "n": 76,
+   "accuracy": 0.842,
+   "likely_share": 0.671,
+   "accuracy_when_likely": 0.941,
+   "per_class": {
+    "tomato__early_blight": 0.778,
+    "tomato__healthy": 1.0,
+    "tomato__late_blight": 0.833,
+    "tomato__leaf_mold": 0.84,
+    "tomato__septoria_leaf_spot": 0.733,
+    "tomato__tomato_yellow_leaf_curl_virus": 1.0
+   },
+   "old_model": {
+    "n": 76,
+    "accuracy": 0.276,
+    "likely_share": 0.158,
+    "accuracy_when_likely": 0.5,
+    "per_class": {
+     "tomato__early_blight": 0.556,
+     "tomato__healthy": 0.25,
+     "tomato__late_blight": 0.417,
+     "tomato__leaf_mold": 0.2,
+     "tomato__septoria_leaf_spot": 0.133,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.333
+    }
+   },
+   "new_model_same_photos": {
+    "n": 76,
+    "accuracy": 0.842,
+    "likely_share": 0.671,
+    "accuracy_when_likely": 0.941,
+    "per_class": {
+     "tomato__early_blight": 0.778,
+     "tomato__healthy": 1.0,
+     "tomato__late_blight": 0.833,
+     "tomato__leaf_mold": 0.84,
+     "tomato__septoria_leaf_spot": 0.733,
+     "tomato__tomato_yellow_leaf_curl_virus": 1.0
+    }
+   }
+  },
+  "plantdoc_web": {
+   "n": 67,
+   "accuracy": 0.597,
+   "likely_share": 0.299,
+   "accuracy_when_likely": 0.9,
+   "per_class": {
+    "tomato__bacterial_spot": 0.375,
+    "tomato__early_blight": 0.375,
+    "tomato__healthy": 0.75,
+    "tomato__late_blight": 0.8,
+    "tomato__leaf_mold": 0.333,
+    "tomato__septoria_leaf_spot": 0.818,
+    "tomato__tomato_mosaic_virus": 0.4,
+    "tomato__tomato_yellow_leaf_curl_virus": 0.833
+   },
+   "old_model": {
+    "n": 67,
+    "accuracy": 0.254,
+    "likely_share": 0.284,
+    "accuracy_when_likely": 0.263,
+    "per_class": {
+     "tomato__bacterial_spot": 0.0,
+     "tomato__early_blight": 0.875,
+     "tomato__healthy": 0.125,
+     "tomato__late_blight": 0.4,
+     "tomato__leaf_mold": 0.0,
+     "tomato__septoria_leaf_spot": 0.273,
+     "tomato__tomato_mosaic_virus": 0.2,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.0
+    }
+   },
+   "new_model_same_photos": {
+    "n": 67,
+    "accuracy": 0.597,
+    "likely_share": 0.299,
+    "accuracy_when_likely": 0.9,
+    "per_class": {
+     "tomato__bacterial_spot": 0.375,
+     "tomato__early_blight": 0.375,
+     "tomato__healthy": 0.75,
+     "tomato__late_blight": 0.8,
+     "tomato__leaf_mold": 0.333,
+     "tomato__septoria_leaf_spot": 0.818,
+     "tomato__tomato_mosaic_virus": 0.4,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.833
+    }
+   }
+  },
+  "plantvillage_lab": {
+   "n": 1071,
+   "accuracy": 0.989,
+   "likely_share": 0.966,
+   "accuracy_when_likely": 0.996,
+   "per_class": {
+    "tomato__bacterial_spot": 0.983,
+    "tomato__early_blight": 1.0,
+    "tomato__healthy": 1.0,
+    "tomato__late_blight": 0.983,
+    "tomato__leaf_mold": 1.0,
+    "tomato__septoria_leaf_spot": 0.981,
+    "tomato__spider_mites_two_spotted_spider_mite": 0.983,
+    "tomato__target_spot": 0.99,
+    "tomato__tomato_mosaic_virus": 1.0,
+    "tomato__tomato_yellow_leaf_curl_virus": 0.968
+   },
+   "old_model": {
+    "n": 1071,
+    "accuracy": 0.985,
+    "likely_share": 0.98,
+    "accuracy_when_likely": 0.995,
+    "per_class": {
+     "tomato__bacterial_spot": 0.957,
+     "tomato__early_blight": 0.98,
+     "tomato__healthy": 1.0,
+     "tomato__late_blight": 0.958,
+     "tomato__leaf_mold": 1.0,
+     "tomato__septoria_leaf_spot": 0.981,
+     "tomato__spider_mites_two_spotted_spider_mite": 0.992,
+     "tomato__target_spot": 0.99,
+     "tomato__tomato_mosaic_virus": 1.0,
+     "tomato__tomato_yellow_leaf_curl_virus": 1.0
+    }
+   },
+   "new_model_same_photos": {
+    "n": 1071,
+    "accuracy": 0.989,
+    "likely_share": 0.966,
+    "accuracy_when_likely": 0.996,
+    "per_class": {
+     "tomato__bacterial_spot": 0.983,
+     "tomato__early_blight": 1.0,
+     "tomato__healthy": 1.0,
+     "tomato__late_blight": 0.983,
+     "tomato__leaf_mold": 1.0,
+     "tomato__septoria_leaf_spot": 0.981,
+     "tomato__spider_mites_two_spotted_spider_mite": 0.983,
+     "tomato__target_spot": 0.99,
+     "tomato__tomato_mosaic_virus": 1.0,
+     "tomato__tomato_yellow_leaf_curl_virus": 0.968
+    }
+   }
+  },
+  "tuta_nigeria_field": {
+   "n": 103,
+   "accuracy": 0.757,
+   "likely_share": 0.631,
+   "accuracy_when_likely": 0.862,
+   "per_class": {
+    "tomato__healthy": 0.96,
+    "tomato__leaf_miner": 0.566
+   },
+   "old_model": {
+    "n": 50,
+    "accuracy": 0.44,
+    "likely_share": 0.16,
+    "accuracy_when_likely": 0.75,
+    "per_class": {
+     "tomato__healthy": 0.44
+    }
+   },
+   "new_model_same_photos": {
+    "n": 50,
+    "accuracy": 0.96,
+    "likely_share": 0.84,
+    "accuracy_when_likely": 1.0,
+    "per_class": {
+     "tomato__healthy": 0.96
+    }
+   }
+  },
+  "wikimedia_web": {
+   "n": 3,
+   "accuracy": 0.333,
+   "likely_share": 0.333,
+   "accuracy_when_likely": 1.0,
+   "per_class": {
+    "tomato__early_blight": 0.0,
+    "tomato__late_blight": 1.0,
+    "tomato__tomato_mosaic_virus": 0.0
+   },
+   "old_model": {
+    "n": 3,
+    "accuracy": 0.333,
+    "likely_share": 0.0,
+    "accuracy_when_likely": null,
+    "per_class": {
+     "tomato__early_blight": 1.0,
+     "tomato__late_blight": 0.0,
+     "tomato__tomato_mosaic_virus": 0.0
+    }
+   },
+   "new_model_same_photos": {
+    "n": 3,
+    "accuracy": 0.333,
+    "likely_share": 0.333,
+    "accuracy_when_likely": 1.0,
+    "per_class": {
+     "tomato__early_blight": 0.0,
+     "tomato__late_blight": 1.0,
+     "tomato__tomato_mosaic_virus": 0.0
+    }
+   }
+  },
+  "ALL_FIELD_PHOTOS": {
+   "n": 862,
+   "accuracy": 0.849,
+   "likely_share": 0.681,
+   "accuracy_when_likely": 0.966,
+   "per_class": {
+    "tomato__bacterial_spot": 0.864,
+    "tomato__early_blight": 0.712,
+    "tomato__healthy": 0.954,
+    "tomato__late_blight": 0.908,
+    "tomato__leaf_miner": 0.802,
+    "tomato__leaf_mold": 0.765,
+    "tomato__septoria_leaf_spot": 0.769,
+    "tomato__spider_mites_two_spotted_spider_mite": 1.0,
+    "tomato__tomato_mosaic_virus": 0.364,
+    "tomato__tomato_yellow_leaf_curl_virus": 0.942
+   }
+  }
+ },
+ "trained_on": "tomato sets listed in 5_data_and_sources/tomato/scan_datasets/README.md",
+ "trained": "2026-12-03",
+ "sure_labels": [
+  "tomato__healthy",
+  "tomato__late_blight",
+  "tomato__tomato_yellow_leaf_curl_virus"
+ ],
+ "sure_labels_note": "Only these labels may be called 'likely' (fairly sure). Chosen 8 Dec 2026 with 4_leaf_scan_model/sure_labels_check.py on the leave-one-set-out scores (loso_v3, 7301 field photos never trained on): labels whose answers at >= 60 % were right at least 75 % of the time (min 30 answers). Measured honestly, 'likely' answers right 70 % -> 79 %."
+}

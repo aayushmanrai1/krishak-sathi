@@ -1,0 +1,51 @@
+# Secrets - never commit
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw copies of downloaded pages and local data
+1_backend_server/raw_pages/
+
+# macOS / editors
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+
+# Run logs (may hold user emails and details) and the https test certificate; never commit
+logs/
+
+# Python virtual environment for leaf-scan training
+.venv*/
+
+# Model weights and score files: too big for GitHub (limit 100 MB per file).
+# Keep them on the Mac or Google Drive. The app needs 1_backend_server/models/*.onnx for the leaf scan.
+*.pt
+*.pth
+*.bin
+*.onnx
+*.npz
+*.safetensors
+*.ckpt
+
+# Leaf-scan training image copies (gigabytes of photos)
+4_leaf_scan_model/tomato_work*/img/
+
+# Photo datasets (gigabytes); keep only their scripts and READMEs
+5_data_and_sources/tomato/*
+!5_data_and_sources/tomato/*.py
+!5_data_and_sources/tomato/README.md
+5_data_and_sources/crop_check/
+
+# The Koshi diary book PDF and its page photos: copyright belongs to the publisher
+5_data_and_sources/sources/
+
+# Flutter build output (rebuilt by start_krishak.sh)
+2_mobile_app_flutter/build/
+2_mobile_app_flutter/.dart_tool/
